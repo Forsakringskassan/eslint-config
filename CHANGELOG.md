@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.1 (2026-11-29)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-sonarjs to v4.2.3 ([#259](undefined/Forsakringskassan/eslint-config/issues/259)) 50477d7
+
 ## 15.14.0 (2026-11-27)
 
 ### Features
