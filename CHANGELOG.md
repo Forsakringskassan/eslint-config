@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.3 (2026-11-30)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.1.9 e057cd0
+
 ## 15.14.2 (2026-11-30)
 
 ### Bug Fixes
