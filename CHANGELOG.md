@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.2 (2026-11-30)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.17.2 d49cd04
+
 ## 15.14.1 (2026-11-29)
 
 ### Bug Fixes
