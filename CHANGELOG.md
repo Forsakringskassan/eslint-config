@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.4 (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.16.0 b7b9da3
+
 ## 15.14.3 (2026-11-30)
 
 ### Bug Fixes
