@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.5 (2026-12-02)
+
+### Bug Fixes
+
+* **deps:** update dependency svelte-eslint-parser to v1.13.0 51d37ea
+
 ## 15.14.4 (2026-12-01)
 
 ### Bug Fixes
