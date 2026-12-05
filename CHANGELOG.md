@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.7 (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.15.0 9082ca8
+
 ## 15.14.6 (2026-12-04)
 
 ### Bug Fixes
