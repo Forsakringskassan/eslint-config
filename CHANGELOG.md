@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.8 (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-import-resolver-typescript to v4.4.6 1406211
+
 ## 15.14.7 (2026-12-05)
 
 ### Bug Fixes
