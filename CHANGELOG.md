@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.10 (2026-12-12)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.2.1 6ec2770
+
 ## 15.14.9 (2026-12-08)
 
 ### Bug Fixes
