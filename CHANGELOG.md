@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.14.12 (2026-12-13)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#261](undefined/Forsakringskassan/eslint-config/issues/261)) b074fee
+
 ## 15.14.11 (2026-12-13)
 
 ### Bug Fixes
