@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.15.0 (2026-12-18)
+
+### Features
+
+* **deps:** update dependency eslint-plugin-unicorn to v81 869b1fc
+
 ## 15.14.14 (2026-12-16)
 
 ### Bug Fixes
