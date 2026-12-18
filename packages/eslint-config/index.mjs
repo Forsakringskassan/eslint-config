@@ -643,30 +643,30 @@ const defaultSandboxConfig = {
  * @param {Config} [override]
  * @returns {Config}
  */
-export function appConfig(override) {
-    return merge(defaultAppConfig, override ?? {});
+export function appConfig(override = {}) {
+    return merge(defaultAppConfig, override);
 }
 
 /**
  * @param {Config} [override]
  * @returns {Config}
  */
-export function docsConfig(override) {
-    return merge(defaultDocsConfig, override ?? {});
+export function docsConfig(override = {}) {
+    return merge(defaultDocsConfig, override);
 }
 
 /**
  * @param {Config} [override]
  * @returns {Config}
  */
-export function examplesConfig(override) {
-    return merge(defaultExampleConfig, override ?? {});
+export function examplesConfig(override = {}) {
+    return merge(defaultExampleConfig, override);
 }
 
 /**
  * @param {Config} [override]
  * @returns {Config}
  */
-export function sandboxConfig(override) {
-    return merge(defaultSandboxConfig, override ?? {});
+export function sandboxConfig(override = {}) {
+    return merge(defaultSandboxConfig, override);
 }
