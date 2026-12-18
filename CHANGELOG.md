@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.15.1 (2026-12-18)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.17.0 ffe4cab
+
 ## 15.15.0 (2026-12-18)
 
 ### Features
