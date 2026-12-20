@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.15.3 (2026-12-20)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-import-x to v4.20.3 c25c9a9
+
 ## 15.15.2 (2026-12-19)
 
 ### Bug Fixes
