@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.15.9 (2026-12-27)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-vue to v10.14.0 9f7b458
+
 ## 15.15.8 (2026-12-26)
 
 ### Bug Fixes
