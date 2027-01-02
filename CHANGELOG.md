@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 15.15.13 (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update dependency @vitest/eslint-plugin to v1.6.30 188bb9d
+
 ## 15.15.12 (2027-01-01)
 
 ### Bug Fixes
